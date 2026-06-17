@@ -1,0 +1,94 @@
+header,
+nav,
+aside,
+[data-testid="sidebarColumn"],
+[data-testid="DMDrawer"]{
+    display:none !important;
+}
+
+/* loading bird */
+
+#feed-loading{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:2147483647;
+}
+
+#feed-loading img{
+    width:140px;
+    height:140px;
+}
+
+/* full width */
+
+main{
+    max-width:none !important;
+    width:100vw !important;
+}
+
+[data-testid="primaryColumn"]{
+    width:100vw !important;
+    max-width:none !important;
+    margin:0 auto !important;
+}
+
+/* cleaner tweets */
+
+article{
+    border-bottom:1px solid #222 !important;
+}
+
+article *{
+    line-height:1.6 !important;
+}
+
+/* keep metrics */
+/* keep reply */
+/* keep repost */
+/* keep like */
+
+/* remove verified */
+
+svg[aria-label="Verified account"]{
+    display:none !important;
+}
+
+/* hide scrollbar */
+
+::-webkit-scrollbar{
+    width:0 !important;
+    height:0 !important;
+}
+
+html{
+    scrollbar-width:none;
+}
+
+body{
+    -ms-overflow-style:none;
+}
+
+#feed-loading{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:2147483647;
+}
+
+#feed-loading img{
+    width:140px;
+    height:140px;
+}
+
+#feed-bird{
+    width:72px !important;
+    height:72px !important;
+    object-fit:contain;
+}
